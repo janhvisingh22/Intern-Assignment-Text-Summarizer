@@ -1,7 +1,7 @@
 AI-Powered Text Summarizer
 This project is an AI-powered text summarization tool built for an internship assignment. The application takes a body of text (like an article or paragraph) as input and uses a sophisticated AI model to generate a concise, abstractive summary.
 
-Features
+Features:
 Abstractive Summarization: Utilizes the facebook/bart-large-cnn model to generate new, human-like summaries rather than just extracting sentences.
 
 Interactive Web UI: A clean, user-friendly interface built with Streamlit that allows for easy text input and clear output.
@@ -10,7 +10,7 @@ Secure by Design: Protects the Hugging Face API token using environment variable
 
 User-Friendly Feedback: Includes loading spinners and clear error messages to enhance the user experience.
 
-🛠️ Tech Stack
+Tech Stack
 Language: Python 3
 
 Framework: Streamlit
