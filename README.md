@@ -1,7 +1,7 @@
-📝 AI-Powered Text Summarizer
+AI-Powered Text Summarizer
 This project is an AI-powered text summarization tool built for an internship assignment. The application takes a body of text (like an article or paragraph) as input and uses a sophisticated AI model to generate a concise, abstractive summary.
 
-✨ Features
+Features
 Abstractive Summarization: Utilizes the facebook/bart-large-cnn model to generate new, human-like summaries rather than just extracting sentences.
 
 Interactive Web UI: A clean, user-friendly interface built with Streamlit that allows for easy text input and clear output.
@@ -19,7 +19,7 @@ AI Model API: Hugging Face Inference API (facebook/bart-large-cnn)
 
 Core Libraries: requests, python-dotenv, streamlit
 
-🚀 How to Run Locally
+How to Run Locally
 Prerequisites
 Python 3.8+
 
@@ -50,7 +50,7 @@ Launch the App:
 
 streamlit run summarizer_app.py
 
-📝 My Development Journey & Learnings
+My Development Journey & Learnings
 For this assignment, I initially considered building a Q&A bot but decided to pivot to a Text Summarizer to tackle a different kind of NLP task.
 
 Choosing the Right Model: I learned that different AI tasks require different models. I researched Hugging Face and selected facebook/bart-large-cnn because it is highly regarded for abstractive summarization. This taught me the importance of choosing the right tool for the job.
